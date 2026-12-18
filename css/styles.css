@@ -1,0 +1,33 @@
+/* Estilos complementarios a Tailwind (CDN) */
+.card{background:#0d1424;border:1px solid #1c2740;border-radius:1rem;padding:1.75rem;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(34,211,238,.45);box-shadow:0 12px 40px -12px rgba(34,211,238,.25)}
+.icon{width:3rem;height:3rem;border-radius:.85rem;display:flex;align-items:center;justify-content:center;font-size:1.4rem}
+.svc-btn{margin-top:auto;padding-top:1.25rem;text-align:left;font-size:.875rem;font-weight:600;color:#22d3ee;transition:color .2s}
+.svc-btn:hover{color:#34d399}
+.lbl{display:block;font-size:.8rem;font-weight:600;color:#94a3b8;margin-bottom:.4rem}
+.inp{width:100%;background:#070b14;border:1px solid #1c2740;border-radius:.75rem;padding:.75rem 1rem;color:#fff;outline:none;transition:border-color .2s,box-shadow .2s}
+.inp:focus{border-color:#22d3ee;box-shadow:0 0 0 3px rgba(34,211,238,.15)}
+.radio{display:flex;align-items:center;gap:.5rem;border:1px solid #1c2740;border-radius:.75rem;padding:.6rem 1rem;cursor:pointer;color:#cbd5e1;font-size:.9rem}
+.radio:has(input:checked){border-color:#22d3ee;background:rgba(34,211,238,.08)}
+.step{background:#0d1424;border:1px solid #1c2740;border-radius:1rem;padding:1.5rem;transition:border-color .25s}
+.step:hover{border-color:rgba(52,211,153,.5)}
+.step h3{color:#fff;font-weight:700;margin-top:1rem}
+.step p{color:#94a3b8;font-size:.875rem;margin-top:.5rem}
+.num{display:inline-flex;width:2.25rem;height:2.25rem;align-items:center;justify-content:center;border-radius:9999px;background:linear-gradient(135deg,#22d3ee,#34d399);color:#070b14;font-weight:800}
+.cert{border:1px solid #1c2740;border-radius:.6rem;padding:.6rem .9rem;color:#e2e8f0;background:#070b14}
+.cert::before{content:"✓ ";color:#34d399;font-weight:700}
+.chip{font-size:.8rem;font-weight:600;border:1px solid #1c2740;border-radius:9999px;padding:.5rem 1rem;color:#94a3b8;transition:all .2s}
+.chip:hover{color:#fff;border-color:#475569}
+.chip[aria-selected="true"]{background:#22d3ee;color:#070b14;border-color:#22d3ee}
+.tech{font-size:.7rem;border:1px solid #1c2740;border-radius:9999px;padding:.2rem .6rem;color:#67e8f9;background:rgba(34,211,238,.06)}
+.shot{height:9rem;border-radius:.75rem;border:1px dashed #263353;background:repeating-linear-gradient(135deg,#0a1120,#0a1120 10px,#0d1628 10px,#0d1628 20px);display:flex;align-items:center;justify-content:center;font-size:.75rem;color:#475569;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.bar{height:var(--h);transform-origin:bottom;animation:grow 1.2s ease-out both}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+#cvModal.open{display:flex}
+.fade-in{animation:fade .4s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.float,.bar,.fade-in{animation:none}html{scroll-behavior:auto}}
+section[id]{scroll-margin-top:4rem}
